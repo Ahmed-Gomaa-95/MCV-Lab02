@@ -1,0 +1,31 @@
+﻿<h1>All Students</h1>
+
+
+<table class="table table-striped table-bordered border-primary">
+    <thead>
+        <tr>
+            <th scope="col">SSN</th>
+            <th scope="col">Name</th>
+            <th scope="col">Address</th>
+            <th scope="col">Age</th>
+            <th scope="col">Mail</th>
+            <th scope="col">Image</th>
+
+
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var s in Model)
+        {
+            <tr>
+                <th scope="row">@s.SSN</th>
+                <td>@s.Name</td>
+                <td>@s.Address</td>
+                <td>@s.Age</td>
+                <td>@s.Email</td>
+                <td>@s.Image</td>
+            </tr>
+            
+        }
+    </tbody>
+</table>
