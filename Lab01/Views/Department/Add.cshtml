@@ -1,0 +1,33 @@
+﻿
+@model Department
+
+
+
+<form action="/Department/AddNew">
+    <div class="mb-3">
+        <label for="exampleInputEmail1" class="form-label">Department Name</label>
+        <input type="text" name ="DeptName" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    </div>
+    <div class="mb-3">
+        <label for="exampleInputPassword1" class="form-label">Location</label>
+        <input type="text" name="DeptLocation" class="form-control" id="exampleInputPassword1">
+    </div>
+    <div class="mb-3">
+        <label for="exampleInputPassword1" class="form-label">Department Manager</label>
+        <input type="text" name="DeptManager" class="form-control" id="exampleInputPassword1">
+    </div>
+    <div class="mb-3">
+        <label for="exampleInputPassword1" class="form-label">Branch</label>
+        @{
+            var branchNames = Enum.GetNames(typeof(Branches));
+        }
+        <select name="Branch" class="form-control" id="exampleInputPassword1">
+            @foreach (var name in branchNames)
+            {
+                <option value="@name">@name</option>
+            }
+        </select>
+
+    </div>
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>

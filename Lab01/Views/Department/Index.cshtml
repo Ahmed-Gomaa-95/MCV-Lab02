@@ -1,0 +1,27 @@
+﻿@model List<Department>
+
+<a href="/Department/Add" class="btn btn-primary">Create New Department</a>
+<h1>All Departments</h1>
+<table class="table table-striped table-bordered border-primary">
+    <thead>
+        <tr>
+            <th scope="col">Department Id</th>
+            <th scope="col">Department Name</th>
+            <th scope="col">Location</th>
+            <th scope="col">Branche</th>
+            <th scope="col">Head of Department</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var d in Model)
+        {
+            <tr>
+                <th scope="row">@d.DeptId</th>
+                <td>@d.DeptName</td>
+                <td>@d.DeptLocation</td>
+                <td>@d.Branch</td>
+                <td>@d.DeptManager</td>
+            </tr>
+        }
+    </tbody>
+   
